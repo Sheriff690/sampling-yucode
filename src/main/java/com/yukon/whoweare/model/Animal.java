@@ -8,7 +8,7 @@ public class Animal {
         this.animalClass = animalClass;
         this.numberOfLegs = numberOfLegs;
     }
-
+// Comment
 
     public String getAnimalClass(){return animalClass;}
     public String getNumberOfLegs() {return numberOfLegs;}
